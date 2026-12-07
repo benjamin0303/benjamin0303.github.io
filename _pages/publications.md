@@ -25,10 +25,6 @@ nav_order: 2
         <p class="kx-pub-title">A Systematic Study of Attention in Data-Driven and Physics-Informed Deep Operator Networks for Thermal and Fluid Transport</p>
         <p class="kx-pub-authors">Amar Alem Koric, Qibang Liu, Samrendra Roy, <strong>Jaewan Park</strong>, Kazuma Kobayashi, Seid Koric, Diab W. Abueidda, Syed Bahauddin Alam</p>
       </li>
-      <li class="kx-pub">
-        <p class="kx-pub-title">FlowMesh: Deterministic Generative Transport of Physical Fields on Unstructured Meshes</p>
-        <p class="kx-pub-authors">Siddharth Verma, <strong>Jaewan Park</strong>, Jay Phil Yoo, Kazuma Kobayashi, Souvik Chakraborty, Syed Bahauddin Alam</p>
-      </li>
     </ol>
   </section>
 
